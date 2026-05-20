@@ -1,4 +1,12 @@
-# AIVONEX — AI Job Description Generator
+# AIVONEX AI Job Description Generator
+<img width="1600" height="761" alt="WhatsApp Image 2026-05-20 at 1 54 50 PM" src="https://github.com/user-attachments/assets/feab566d-0dc3-4e3a-87f0-64858ab9f23a" />
+<img width="1600" height="730" alt="WhatsApp Image 2026-05-20 at 1 55 37 PM" src="https://github.com/user-attachments/assets/088c678a-7cf6-4629-8b48-a217553a4428" />
+<img width="1600" height="734" alt="WhatsApp Image 2026-05-20 at 1 56 53 PM" src="https://github.com/user-attachments/assets/557c7fc5-c3d3-464a-8736-6fa554fc2177" />
+
+<img width="1600" height="761" alt="WhatsApp Image 2026-05-20 at 1 57 44 PM" src="https://github.com/user-attachments/assets/61a764e1-164c-4744-8e56-3fb84c351341" />
+
+
+
 
 > Full-stack AI-powered Job Description Generator built by **AIVONEX SMC-PVT LTD**  
 > Frontend: React + Vite | Backend: FastAPI + Groq (llama-3.3-70b-versatile)
