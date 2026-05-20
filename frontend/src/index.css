@@ -1,0 +1,80 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  /* Backgrounds - layered deep navy */
+  --bg0: #060710;
+  --bg1: #09091a;
+  --bg2: #0d0e20;
+  --bg3: #111228;
+  --bg4: #161830;
+  --bg5: #1c1f3a;
+
+  /* Primary — Indigo */
+  --p:     #6366f1;
+  --p-lt:  #a5b4fc;
+  --p-dk:  #4f46e5;
+  --p-pale:rgba(99,102,241,0.12);
+  --p-glow:rgba(99,102,241,0.20);
+  --p-bdr: rgba(99,102,241,0.30);
+  --p-bdr2:rgba(99,102,241,0.60);
+
+  /* Accent — Cyan */
+  --c:     #22d3ee;
+  --c-pale:rgba(34,211,238,0.10);
+  --c-bdr: rgba(34,211,238,0.30);
+
+  /* States */
+  --green:     #10b981;
+  --green-pale:rgba(16,185,129,0.10);
+  --green-bdr: rgba(16,185,129,0.30);
+  --red:       #ef4444;
+  --red-pale:  rgba(239,68,68,0.10);
+  --red-bdr:   rgba(239,68,68,0.30);
+  --amber:     #f59e0b;
+
+  /* Text — ALL HIGH CONTRAST WHITE */
+  --w1: #ffffff;
+  --w2: #e2e8ff;
+  --w3: #a8b3d4;
+  --w4: #5c6a8a;
+
+  /* Borders */
+  --b1: rgba(255,255,255,0.08);
+  --b2: rgba(255,255,255,0.14);
+
+  /* Radius */
+  --r2:6px; --r3:10px; --r4:14px; --r5:18px; --r6:24px; --rr:9999px;
+
+  /* Font */
+  --f: 'Plus Jakarta Sans', sans-serif;
+
+  /* Transitions */
+  --t: all 0.17s cubic-bezier(.4,0,.2,1);
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--f);
+  background: var(--bg0);
+  color: var(--w1);
+  min-height: 100vh;
+  font-size: 14px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--bg1); }
+::-webkit-scrollbar-thumb { background: var(--bg5); border-radius: 3px; }
+
+/* Animations */
+@keyframes fadeUp  { from{opacity:0;transform:translateY(20px)} to{opacity:1;transform:translateY(0)} }
+@keyframes fadeIn  { from{opacity:0} to{opacity:1} }
+@keyframes spin    { to{transform:rotate(360deg)} }
+@keyframes blink   { 0%,100%{opacity:0.3} 50%{opacity:1} }
+
+.fu { animation:fadeUp  .45s cubic-bezier(.4,0,.2,1) both; }
+.fi { animation:fadeIn  .3s ease both; }
+.d1{animation-delay:.05s}.d2{animation-delay:.10s}.d3{animation-delay:.15s}
+.d4{animation-delay:.20s}.d5{animation-delay:.25s}.d6{animation-delay:.30s}
